@@ -38,5 +38,5 @@ gestion-notes est un petit programme Python qui lit un fichier CSV de notes et c
 
 \- Dépôt : https://github.com/keyce-b3-groupe7-Versioning/gestion-notes
 
-\- Site : adresse à compléter
+\- Site : https://keyce-b3-groupe7-versioning.github.io/gestion-notes/
 
