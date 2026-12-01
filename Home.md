@@ -16,7 +16,7 @@ gestion-notes est un petit programme Python qui lit un fichier CSV de notes et c
 
 - Namekong Leonora (Leonora-maker316) : ex aequo (git bisect), release automatique, 1er incident
 
-- Tientcheu Touffa Manuella (hope152) : intégration continue, moyenne pondérée
+- Tientcheu Touffa Manuella (hope152) : intégration continue, moyenne pondérée,intégration continue, moyenne pondérée, automatisation IA (PR #42, #43, #45), critique IA & revues PR (#44, #47)
 
 - Ndoh Mbong Agnes Bellinda (bellindandoh) : export JSON, wiki du projet
 
