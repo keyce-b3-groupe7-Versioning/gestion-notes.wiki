@@ -12,7 +12,7 @@ gestion-notes est un petit programme Python qui lit un fichier CSV de notes et c
 
 - Baana Mengue Dominique (dominiquebaana-dot) : cheffe de groupe, release 1.0.0
 
-- Touotchi Kuete Merveille Bernice (merveille69-star) : site GitHub Pages, Admis/Ajourné
+- Touotchi Kuete Merveille Bernice (merveille69-star) : site GitHub Pages, Admis/Ajourné, statistiques de la promotion
 
 - Namekong Leonora (Leonora-maker316) : ex aequo (git bisect), release automatique, 1er incident
 
