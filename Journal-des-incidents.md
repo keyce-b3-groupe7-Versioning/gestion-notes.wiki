@@ -60,3 +60,10 @@ Chaque membre raconte ses incidents avec le modèle ci-dessous.
 
 - **Leçon :** vérifier les paramètres du dépôt (Pages, environnements) avant la première release.
 
+### Incident 3 – Erreur illisible si le fichier CSV est introuvable (correctif 1.0.1)
+
+- **Date :** 30/11/2026 – 01/12/2026
+- **Responsables :** Belinda (diagnostic, test, correction) ; Dominique (version, PR, tag, report). Tâche initialement prévue pour Leonora, reprise car son PC était en panne et elle n'avait plus accès à son compte.
+- **Constat :** `python -m gestion_notes fichier_inexistant.csv` affichait un traceback Python au lieu d'un message clair.
+- **Commandes utilisées :** `git switch -c hotfix/1.0.1` depuis main, test ajouté dans `tests/test_cli.py`, correction dans `__main__.py`, passage en version 1.0.1, `git tag -a v1.0.1`, `git push origin v1.0.1`.
+- **Correction :** issue #40, PR #44 (vers main), PR #47 (report dans develop), version v1.0.1 publiée.
